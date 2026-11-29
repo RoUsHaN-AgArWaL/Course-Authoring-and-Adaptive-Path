@@ -1,65 +1,96 @@
-GLA University Mathura — PATHLAB
-PATHLAB is a university-facing course authoring and adaptive learning studio for GLA University Mathura. It helps faculty visually create branching course graphs, define adaptive learning rules, manage student profiles, and simulate how different learners move through the same course.
-What is included
-The project includes:
-- Academic Dashboard
-- GLA Course Catalogue
-- Faculty Authoring Studio built with React
-- Visual course graph editor using React Flow
-- Student Profiles
-- Academic Routing Rules
-- Student Journey Simulation
-- Graph validation
-It comes preloaded with CSE-101: Programming Fundamentals, mapped to B.Tech Computer Science & Engineering, Semester II, and editable sample learners:
-- Aarav Sharma — score 28, Slow pace, routed through Academic Support Lab.
-- Meera Singh — score 56, Normal pace, routed through Programming Lab Practice.
-- Riya Verma — score 86, Fast pace, routed through Extension: Problem Solving.
-The course graph, routing rules, and learner profiles can be managed within the frontend demo using its sample data.
-Technology stack
-- HTML
-- CSS
-- JavaScript
-- React
-- React Flow
-Features
-Academic Dashboard
-Shows course, module, and learner overview information with a dashboard-style interface.
-GLA Course Catalogue
-Displays courses and provides an interface to view and manage course details.
-Faculty Authoring Studio
-Allows faculty to visually create and edit course structures using a node-based graph editor powered by React Flow.
-Student Profiles
-Provides editable learner profiles with scores and learning pace information.
-Academic Routing Rules
-Allows faculty to define and review adaptive rules used to determine a learner's next course module.
-Student Journey Simulation
-Simulates a learner's journey through the course graph based on their score, pace, and the configured routing rules.
-Graph Validation
-Checks the course graph for structural issues such as disconnected or unreachable modules and potential cycles, and displays validation feedback.
-Getting started
-Install the project's dependencies and start the frontend development environment using the scripts configured in the project.
-npm install
-npm run dev
-Open the local URL shown in the terminal after the development server starts.
-Architecture
-PATHLAB is a frontend application built with React. HTML provides the app structure, CSS handles layout and styling, and JavaScript powers interactions and application behavior.
+PATHLAB — Adaptive Learning Path Studio
+<p align="center">
+  <strong>A visual course authoring and adaptive learning platform for GLA University Mathura.</strong>
+</p><p align="center">
+  Design branching courses, configure learning paths, and simulate how students navigate learning content.
+</p>Overview
+PATHLAB is a frontend demonstration of an adaptive learning studio designed for faculty. It provides a visual workspace to build course structures, configure academic routing rules, manage learner profiles, and explore personalized learning journeys.
 
-React Flow is used for the visual course authoring experience, including draggable nodes, connected edges, graph editing, and course journey visualization. The interface includes dashboard navigation, course and learner views, rule editing, simulation controls, graph validation, and responsive layouts.
-Completed features
-- Dashboard overview
-- Course catalogue interface
-- Course and learner management interfaces
-- React Flow course graph authoring
-- Node and edge editing
-- Node-type styling
-- Adaptive routing rule editor
-- Student journey simulation interface
-- Route highlighting
-- Graph validation and warnings
-- Responsive layout
-- Loading, success, and error feedback
-- Sample course and learner data
-Limitations
-This is a frontend demonstration project. Data is handled within the client-side demo and is not connected to a backend, database, authentication system, or multi-user service. Persistence across sessions depends on the client-side storage implementation, if configured.
-Project purpose
-PATHLAB demonstrates how faculty can design branching learning paths and visualize adaptive student journeys through an interactive, node-based course graph.
+Instead of presenting a course as a fixed sequence, PATHLAB lets faculty visualize different routes students may take based on their learning progress.
+Features
+- Academic Dashboard — At-a-glance overview of courses, modules, and learners.
+- GLA Course Catalogue — Browse and manage course information.
+- Faculty Authoring Studio — Create and edit course structures in a visual workspace.
+- Visual Course Graph — Build branching learning paths using draggable nodes and connected edges with React Flow.
+- Student Profiles — View learner scores and learning pace.
+- Adaptive Routing Rules — Configure rules that guide learners toward different modules.
+- Journey Simulation — Simulate a learner's path through the course graph.
+- Graph Validation — Identify graph structure issues and display validation feedback.
+- Responsive Interface — Layout designed to adapt to different screen sizes.
+Tech Stack
+Technology	Role
+HTML	Application structure
+CSS	Styling, layouts, and responsive design
+JavaScript	Interactions and application behavior
+React	UI components and frontend state
+React Flow	Node-based course graph editor
+
+
+Demo Course
+The project includes a sample course:
+
+CSE-101: Programming Fundamentals
+B.Tech Computer Science & Engineering · Semester II
+Sample Learners
+Learner	Score	Learning Pace	Sample Route
+Aarav Sharma	28	Slow	Academic Support Lab
+Meera Singh	56	Normal	Programming Lab Practice
+Riya Verma	86	Fast	Extension: Problem Solving
+
+
+Getting Started
+Prerequisites
+- Node.js
+- npm
+Installation
+# Clone the repository
+git clone <your-repository-url>
+
+# Navigate to the project folder
+cd <project-folder>
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+Open the local development URL displayed in your terminal.
+The available scripts may vary depending on the project's package configuration.
+
+How It Works
+1. Choose a course from the catalogue.
+2. Build a learning graph by adding nodes and connecting course modules.
+3. Configure adaptive rules to define how learners are routed.
+4. Select a learner profile with a score and learning pace.
+5. Run a simulation to see the learner's route through the course.
+6. Review validation feedback to spot potential graph issues.
+Project Structure
+The frontend is organized around the interface, reusable React components, graph authoring, and styling. Exact folder names may vary based on the repository layout.
+PATHLAB/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+└── package.json
+Screenshots
+Add screenshots or GIF previews of the dashboard, course graph editor, and student journey simulation here.
+
+<!-- Example:
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="PATHLAB dashboard" width="80%">
+</p>
+-->Scope
+PATHLAB is a frontend-focused academic demonstration. It uses the following technologies only:
+
+HTML · CSS · JavaScript · React · React Flow
+
+It does not include a backend, API server, database, authentication service, or server-side functionality.
+Purpose
+PATHLAB explores how visual course design and adaptive learning concepts can make academic learning paths easier to create, understand, and simulate.
+<p align="center">
+  Built as an academic project for GLA University Mathura.
+</p>
